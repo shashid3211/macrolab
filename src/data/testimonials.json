@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t1",
+    "name": "Dr. Anand Joshi",
+    "role": "Head of Department, Computer Science & Engineering",
+    "institution": "Engineering Institute, Karnataka",
+    "category": "Collegiate Partnership",
+    "quote": "MacroLab's faculty development program and hands-on LLM engineering lab bridged the gap between our university syllabus and production standards. Our students went from conceptual awareness to building verified vector search systems in just one semester.",
+    "metric": "+68% student lab pass rate on complex microservices",
+    "focus": "Advanced AI Curriculum"
+  },
+  {
+    "id": "t2",
+    "name": "Sunita Patil",
+    "role": "Academic Coordinator",
+    "institution": "Senior Secondary Academy, Belagavi",
+    "category": "Edverse K-12",
+    "quote": "Integrating Edverse into our Grade 8 and 9 timetable brought computer science alive. The transition from block-based reasoning to real Python syntax was seamless for our students, without overwhelming our teaching faculty.",
+    "metric": "100% active student participation in coding labs",
+    "focus": "Edverse Coding Literacy"
+  },
+  {
+    "id": "t3",
+    "name": "Kiran Deshmukh",
+    "role": "Associate Professor & Lab In-Charge",
+    "institution": "Technical Institute, North Karnataka",
+    "category": "Cloud & DevOps Labs",
+    "quote": "The AI-DevOps curriculum provided by MacroLab replaced toy deployment tutorials with real Docker clusters, Terraform configurations, and CI/CD pipelines. It is the most practical engineering syllabus we have evaluated.",
+    "metric": "Real git-based code review workflows implemented",
+    "focus": "AI-DevOps Engineering"
+  },
+  {
+    "id": "t4",
+    "name": "Rahul Kulkarni",
+    "role": "Engineering Graduate & Intern",
+    "institution": "Belagavi Technical Cohort",
+    "category": "Industry Internship",
+    "quote": "During my MacroLab internship, my code was reviewed through strict pull requests just like in a high-growth tech startup. Working on autonomous agent state machines gave me tangible projects to demonstrate in technical interviews.",
+    "metric": "Shipped 3 production-grade open PRs during internship",
+    "focus": "Agentic AI & LangGraph"
+  }
+]

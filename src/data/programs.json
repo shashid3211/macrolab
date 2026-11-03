@@ -1,0 +1,267 @@
+[
+  {
+    "id": "llm-engineer",
+    "slug": "llm-engineer",
+    "title": "LLM Engineer",
+    "tagline": "Architecting Production-Grade Large Language Model Systems",
+    "description": "Large language models, prompt engineering, RAG, AI application development, model integration and evaluation.",
+    "curriculumOverview": "Focuses on engineering end-to-end applications powered by state-of-the-art foundation models. Covers vector embeddings, semantic retrieval, retrieval-augmented generation (RAG) architectures, inference optimization, synthetic evaluations, and guardrail integration.",
+    "topics": [
+      "Foundation Models & Architecture Dynamics",
+      "Advanced Prompt Engineering & Chain-of-Thought",
+      "Retrieval-Augmented Generation (RAG) & Hybrid Vector Search",
+      "Model Context Windows, Chunking & Rerankers",
+      "LLM Integration Frameworks & Function Calling",
+      "Evaluation Metrics, Synthetic Benchmarks & Red-Teaming"
+    ],
+    "detailedModules": [
+      {
+        "moduleNumber": "01",
+        "title": "Foundation Models & Latency Tradeoffs",
+        "details": "Tokenization mechanics, context windows, open-weight vs proprietary API tradeoffs, quantization, and local execution with Ollama and vLLM."
+      },
+      {
+        "moduleNumber": "02",
+        "title": "Advanced Prompt Engineering & Structured Outputs",
+        "details": "Few-shot calibration, ReAct reasoning trees, JSON schema enforcement, Pydantic validation, and dynamic prompt templates."
+      },
+      {
+        "moduleNumber": "03",
+        "title": "Production RAG & Vector Indexing",
+        "details": "Document chunking strategies, dense embeddings, hybrid BM25 + vector search, cross-encoder reranking, and metadata filtering."
+      },
+      {
+        "moduleNumber": "04",
+        "title": "Evaluation, Guardrails & Observability",
+        "details": "Synthetic test generation, LLM-as-a-judge frameworks, NeMo Guardrails, hallucination scoring, and distributed tracing with OpenInference."
+      }
+    ],
+    "keyTechnologies": [
+      "LangChain",
+      "LlamaIndex",
+      "Qdrant / Milvus",
+      "HuggingFace",
+      "Ollama / vLLM",
+      "OpenAI / Gemini APIs"
+    ],
+    "practicalOutcomes": [
+      "Build custom domain RAG engines with hybrid keyword-vector retrieval",
+      "Implement guardrails and hallucination evaluation test suites",
+      "Deploy low-latency local and API-based inference pipelines"
+    ],
+    "targetAudience": "Software developers, computer science students, and engineers looking to specialize in modern AI systems.",
+    "deliveryFormat": "Hands-on practical cohorts & institutional lab batches. Curriculum customized per cohort."
+  },
+  {
+    "id": "agentic-ai",
+    "slug": "agentic-ai",
+    "title": "Agentic AI",
+    "tagline": "Autonomous Agents, Multi-Agent Orchestration & Tool Systems",
+    "description": "AI agents, tool calling, orchestration, workflows, multi-agent systems and automation.",
+    "curriculumOverview": "Teaches the architecture of autonomous decision-making software. Students master multi-agent coordination, goal planning, tool-use execution loops, memory persistence, human-in-the-loop workflows, and robust state machines.",
+    "topics": [
+      "Autonomous Agent Cognitive Architectures (ReAct, Plan-and-Solve)",
+      "Dynamic Tool Calling & Structured Schema Outputs",
+      "Multi-Agent Collaboration & Role-Based Swarms",
+      "Short-term & Long-term Agent Memory Systems",
+      "Human-in-the-Loop Approval Workflows & Guardrails",
+      "Autonomous Workflow Execution & Error Recovery"
+    ],
+    "detailedModules": [
+      {
+        "moduleNumber": "01",
+        "title": "Agent Anatomy & Cognitive Loops",
+        "details": "Perception, planning, and execution loops. Implementing single-agent tools with deterministic JSON schemas and error-recovery handlers."
+      },
+      {
+        "moduleNumber": "02",
+        "title": "Graph-Based Workflows with LangGraph",
+        "details": "State machines, cyclic execution graphs, branching conditionals, state checkpoints, and thread persistence."
+      },
+      {
+        "moduleNumber": "03",
+        "title": "Multi-Agent Coordination & Swarms",
+        "details": "Hierarchical agent teams, role specialization (Planner, Researcher, Coder, Critic), consensus algorithms, and task delegation."
+      },
+      {
+        "moduleNumber": "04",
+        "title": "Long-Term Memory & Human Intervention",
+        "details": "Episodic and semantic memory architectures, human-in-the-loop validation checkpoints, and safe action execution policies."
+      }
+    ],
+    "keyTechnologies": [
+      "LangGraph",
+      "CrewAI",
+      "AutoGen",
+      "Pydantic AI",
+      "FastAPI",
+      "Vector State Stores"
+    ],
+    "practicalOutcomes": [
+      "Engineer multi-agent research and software testing swarms",
+      "Build resilient tool-calling agents interacting with external REST APIs and databases",
+      "Design deterministic state-machine agent graphs with checkpointing and state rollback"
+    ],
+    "targetAudience": "Backend developers, AI practitioners, and institutional engineering students seeking cutting-edge agentic workflows.",
+    "deliveryFormat": "Intensive project-based training & institutional workshops. Customizable syllabus."
+  },
+  {
+    "id": "ai-cloud-engineer",
+    "slug": "ai-cloud-engineer",
+    "title": "AI-Cloud Engineer",
+    "tagline": "Cloud Infrastructure, High-Throughput Model Serving & Resilient Scaling",
+    "description": "Cloud architecture, AI deployment, infrastructure, scalable AI applications and cloud services.",
+    "curriculumOverview": "Bridges modern cloud architecture with machine learning workloads. Covers provisioning compute, elastic GPU clusters, API gateways, serverless AI runtimes, containerized model serving, and zero-downtime blue/green model deployments.",
+    "topics": [
+      "Modern Cloud Fundamentals & Architecture Design",
+      "GPU & TPU Compute Management on Cloud (GCP / AWS)",
+      "Model Packaging & Containerization (Docker, Triton)",
+      "Serverless Runtimes & High-Concurrency Ingress",
+      "Elastic Autoscaling for Fluctuating Inference Loads",
+      "Cloud Identity, Network Security & VPC Architecture for AI"
+    ],
+    "detailedModules": [
+      {
+        "moduleNumber": "01",
+        "title": "Cloud AI Infrastructure Architecture",
+        "details": "Cloud VPC isolation, subnets, NAT gateways, compute quotas, and GPU instance provisioning on AWS and Google Cloud Platform."
+      },
+      {
+        "moduleNumber": "02",
+        "title": "Model Serving & Optimized Runtimes",
+        "details": "Containerizing models with Docker, multi-worker serving with Triton and TorchServe, and hardware acceleration on CUDA."
+      },
+      {
+        "moduleNumber": "03",
+        "title": "Serverless & Elastic Scaling",
+        "details": "Configuring Cloud Run and KNative for scale-to-zero model proxy routing, queuing systems, and batch request handling."
+      },
+      {
+        "moduleNumber": "04",
+        "title": "Production Deployment & Cost Governance",
+        "details": "Blue-green deployment strategies, canary routing, budget alerts, GPU spot instance orchestration, and enterprise compliance."
+      }
+    ],
+    "keyTechnologies": [
+      "Google Cloud Platform",
+      "AWS",
+      "Docker",
+      "Kubernetes / KNative",
+      "Triton / TorchServe",
+      "Cloud Run & Vertex AI"
+    ],
+    "practicalOutcomes": [
+      "Provision elastic GPU compute instances with automated scale-to-zero",
+      "Deploy production LLM endpoints behind load-balanced secure API gateways",
+      "Architect compliant, isolated VPC cloud topologies for sensitive enterprise data"
+    ],
+    "targetAudience": "Cloud practitioners, systems engineers, and technical graduates pursuing cloud infrastructure careers.",
+    "deliveryFormat": "Real cloud lab environments, project labs, and institutional training programs."
+  },
+  {
+    "id": "ai-cloud-data-engineer",
+    "slug": "ai-cloud-data-engineer",
+    "title": "AI-Cloud Data Engineer",
+    "tagline": "High-Volume Pipelines, Vector Storage & AI-Ready Data Architectures",
+    "description": "Data engineering, ETL/ELT, data pipelines, cloud data platforms, data processing and AI-ready data architecture.",
+    "curriculumOverview": "Focuses on the bedrock of modern intelligence: data architecture. Learn to build automated batch and streaming ETL/ELT pipelines, manage vector databases at scale, govern data lakes, and transform raw organizational data into clean, AI-ready embeddings.",
+    "topics": [
+      "Modern Data Warehouse & Lakehouse Fundamentals",
+      "ETL/ELT Pipeline Orchestration & Workflow Scheduling",
+      "Real-time Streaming Ingestion (Kafka / PubSub)",
+      "Data Cleaning, Chunking & Embedding Generation Pipelines",
+      "Distributed Data Processing at Scale (Spark / dbt)",
+      "Data Lineage, Governance & AI Data Quality Checks"
+    ],
+    "detailedModules": [
+      {
+        "moduleNumber": "01",
+        "title": "Data Modeling for Intelligence Workloads",
+        "details": "Designing relational schemas, dimensional models, document stores, and vector indexes with pgvector."
+      },
+      {
+        "moduleNumber": "02",
+        "title": "ETL/ELT Pipelines & Orchestration",
+        "details": "Building scheduled data pipelines with Airflow/Prefect, transformations using dbt, and automated ingestion."
+      },
+      {
+        "moduleNumber": "03",
+        "title": "Streaming Data & Event-Driven Processing",
+        "details": "Kafka and GCP PubSub real-time consumers, windowing aggregations, and stream parsing into vector stores."
+      },
+      {
+        "moduleNumber": "04",
+        "title": "Lakehouses & Distributed Computing",
+        "details": "Apache Spark operations on massive unstructured datasets, parquet optimization, and data lineage tracking."
+      }
+    ],
+    "keyTechnologies": [
+      "Apache Spark",
+      "Apache Kafka",
+      "dbt",
+      "BigQuery / Snowflake",
+      "PostgreSQL / pgvector",
+      "Airflow / Prefect"
+    ],
+    "practicalOutcomes": [
+      "Build automated pipelines that ingest, parse, and embed unstructured document stores",
+      "Implement real-time streaming architectures with latency monitoring",
+      "Design scalable lakehouse schemas optimized for analytics and LLM retrieval"
+    ],
+    "targetAudience": "Data analysts, database administrators, and aspiring data engineers.",
+    "deliveryFormat": "Modular cohort training with real enterprise datasets."
+  },
+  {
+    "id": "ai-devops-engineer",
+    "slug": "ai-devops-engineer",
+    "title": "AI-DevOps Engineer",
+    "tagline": "CI/CD Automation, Infrastructure as Code & Observability for AI",
+    "description": "CI/CD, containerization, cloud infrastructure, infrastructure as code, observability and AI-powered DevOps.",
+    "curriculumOverview": "Teaches the operational discipline required to continuously deploy and monitor software and AI systems in production. Covers GitOps, Terraform infrastructure as code, automated testing pipelines, model telemetry, trace monitoring, and self-healing systems.",
+    "topics": [
+      "Containerization & Microservices Architecture",
+      "Infrastructure as Code (Terraform / OpenTofu)",
+      "Continuous Integration & Deployment (GitHub Actions, ArgoCD)",
+      "Kubernetes Cluster Orchestration & Helm Charts",
+      "Observability, Distributed Tracing & Token Usage Metrics",
+      "AI-Powered Automation in Operations & Incident Remediation"
+    ],
+    "detailedModules": [
+      {
+        "moduleNumber": "01",
+        "title": "Infrastructure as Code & GitOps",
+        "details": "Declarative multi-cloud provisioning with Terraform, state management, module reuse, and automated GitOps with ArgoCD."
+      },
+      {
+        "moduleNumber": "02",
+        "title": "Automated Testing & CI/CD Pipelines",
+        "details": "Designing GitHub Actions workflows for continuous linting, unit testing, Docker image building, and automated vulnerability scanning."
+      },
+      {
+        "moduleNumber": "03",
+        "title": "Kubernetes Cluster Engineering",
+        "details": "Deploying Kubernetes pods, services, ingress controllers, ConfigMaps, Secrets, and Helm package managers."
+      },
+      {
+        "moduleNumber": "04",
+        "title": "Full-Stack Observability & Model Drift",
+        "details": "Prometheus, Grafana, OpenTelemetry tracing, monitoring token latency, and incident alerting."
+      }
+    ],
+    "keyTechnologies": [
+      "Terraform",
+      "Kubernetes",
+      "GitHub Actions",
+      "Prometheus & Grafana",
+      "OpenTelemetry",
+      "ArgoCD"
+    ],
+    "practicalOutcomes": [
+      "Automate reproducible cloud infrastructure with declarative Terraform code",
+      "Implement end-to-end GitOps pipelines triggering automated regression testing",
+      "Set up full-stack observability with latency, drift, and cost telemetry dashboards"
+    ],
+    "targetAudience": "DevOps engineers, sysadmins, and software engineers targeting production operations.",
+    "deliveryFormat": "Hands-on live sandbox environments & institutional engineering labs."
+  }
+]

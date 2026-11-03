@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #101426;
+    --bg-secondary: #252C46;
+    --accent-primary: #7966EF;
+    --accent-secondary: #34B8D4;
+    --bg-light: #F7F8FC;
+    --text-white: #FFFFFF;
+    --text-muted: #A8AFC2;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #101426;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom utility glow and hairline border helpers */
+.border-subtle {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.border-accent {
+  border-color: rgba(121, 102, 239, 0.3);
+}
+
+.bg-radial-hero {
+  background: radial-gradient(circle at 50% 0%, rgba(121, 102, 239, 0.15) 0%, rgba(52, 184, 212, 0.05) 45%, rgba(16, 20, 38, 0) 70%);
+}
+
+.bg-radial-card {
+  background: radial-gradient(circle at 80% 20%, rgba(121, 102, 239, 0.08) 0%, rgba(37, 44, 70, 0.6) 80%);
+}

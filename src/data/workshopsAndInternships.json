@@ -1,0 +1,42 @@
+[
+  {
+    "id": "offline-bootcamp",
+    "title": "On-Campus Hands-on Bootcamps",
+    "type": "offline",
+    "category": "bootcamp",
+    "description": "Intensive 2 to 5-day on-campus practical engineering bootcamps hosted directly at colleges and schools in Belagavi and across Karnataka.",
+    "focusAreas": ["Full-Stack Fundamentals", "Python & Algorithms", "LLM Integration", "Docker & DevOps"],
+    "highlights": ["In-person mentor guidance", "Live project sprints", "Peer coding challenges"],
+    "targetLearners": "College students, school batches, and faculty members."
+  },
+  {
+    "id": "online-workshops",
+    "title": "Live Online Technical Workshops",
+    "type": "online",
+    "category": "workshop",
+    "description": "Interactive weekend and evening technical deep-dives led by practitioners, accessible to students and professionals anywhere.",
+    "focusAreas": ["Agentic Workflows with LangGraph", "Prompt Engineering & RAG", "Terraform on Cloud", "Modern Data Pipelines"],
+    "highlights": ["Interactive coding sessions", "Recorded reference material", "Direct Q&A discussions"],
+    "targetLearners": "Aspiring AI engineers, working software professionals, and students."
+  },
+  {
+    "id": "industry-internships",
+    "title": "Industry-Oriented Engineering Internships",
+    "type": "hybrid",
+    "category": "internship",
+    "description": "Structured, project-based engineering internships where candidates work on real software architectures, git-based pull request workflows, and production-like codebases.",
+    "focusAreas": ["AI Systems Development", "Cloud DevOps Automation", "Full-Stack Web Engineering", "Data Engineering"],
+    "highlights": ["Real pull request reviews", "Industry mentor checkpoints", "Tangible portfolio project"],
+    "targetLearners": "Pre-final & final year engineering students, BCA/MCA graduates."
+  },
+  {
+    "id": "project-based-training",
+    "title": "Practical Project-Based Training",
+    "type": "hybrid",
+    "category": "bootcamp",
+    "description": "Outcome-driven modules where every theoretical concept is immediately reinforced by building and shipping an end-to-end software deliverable.",
+    "focusAreas": ["Production RAG Systems", "Microservices Deployment", "Containerized Pipelines"],
+    "highlights": ["Zero lecture-only sessions", "100% code-driven", "Architecture review rubrics"],
+    "targetLearners": "Institutional student cohorts and individual upskillers."
+  }
+]

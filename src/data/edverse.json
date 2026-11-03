@@ -1,0 +1,65 @@
+{
+  "name": "Edverse",
+  "subheading": "MacroLab's Institutional Coding Education Platform",
+  "tagline": "Coding & Technology Education for Schools and Colleges",
+  "externalUrl": "https://edverse.macrolab.net.in",
+  "isExternalLive": false,
+  "description": "Edverse is MacroLab’s specialized coding education product delivering structured computational thinking, algorithms, and practical programming to schools and undergraduate engineering colleges.",
+  "keyPillars": [
+    {
+      "title": "K-12 School Coding",
+      "description": "Visual programming, block-to-text transitions, algorithmic thinking, and foundational Python/Web literacy for grades 6–12."
+    },
+    {
+      "title": "Collegiate Engineering Programs",
+      "description": "Data structures, modern full-stack development, version control, and production development practices for college students."
+    },
+    {
+      "title": "Institutional Partnerships",
+      "description": "Turnkey curriculum integration, customized academic labs, and semester-long guided practical coursework."
+    },
+    {
+      "title": "Faculty Enablement (FDP)",
+      "description": "Hands-on training for institutional computer science faculty to master modern stacks and pedagogies."
+    }
+  ],
+  "schoolCurriculumStages": [
+    {
+      "stage": "Grades 6–8",
+      "name": "Foundational Computational Thinking",
+      "focus": "Algorithmic logic, block-based abstractions, basic conditionals, and game design concepts."
+    },
+    {
+      "stage": "Grades 9–10",
+      "name": "Syntax & Structured Programming",
+      "focus": "Python fundamentals, loops, functions, basic data handling, and web building basics."
+    },
+    {
+      "stage": "Grades 11–12",
+      "name": "Applied Computing & Project Sprints",
+      "focus": "Object-oriented programming, data structures, simple databases, and practical problem-solving."
+    }
+  ],
+  "collegeCurriculumStages": [
+    {
+      "stage": "1st–2nd Semester",
+      "name": "Core Software Construction",
+      "focus": "Linux CLI, Git workflows, clean code principles, and algorithm complexity analysis."
+    },
+    {
+      "stage": "3rd–4th Semester",
+      "name": "Full-Stack Web & Systems",
+      "focus": "Modern TypeScript, Node.js, relational database architecture, and REST API design."
+    },
+    {
+      "stage": "5th–6th Semester",
+      "name": "Cloud, Containers & Microservices",
+      "focus": "Docker, Kubernetes fundamentals, cloud deployment, and CI/CD pipelines."
+    },
+    {
+      "stage": "7th–8th Semester",
+      "name": "Applied AI & Capstone Deliverables",
+      "focus": "LLM systems, RAG architecture, agentic loops, and production capstone code reviews."
+    }
+  ]
+}

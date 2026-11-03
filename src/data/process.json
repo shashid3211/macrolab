@@ -1,0 +1,46 @@
+[
+  {
+    "step": "01",
+    "title": "Discover Institutional Needs",
+    "phase": "Discovery & Alignment",
+    "description": "We consult with academic leadership and faculty to assess current student competencies, curriculum goals, and infrastructure capabilities.",
+    "deliverables": [
+      "Student baseline skill diagnostic",
+      "Lab infrastructure & cloud capability audit",
+      "Institutional timetable integration planning"
+    ]
+  },
+  {
+    "step": "02",
+    "title": "Design the Learning Program",
+    "phase": "Curriculum Architecture",
+    "description": "We tailor a custom, outcome-oriented syllabus matching institutional timelines, student skill baselines, and industry relevance.",
+    "deliverables": [
+      "Custom syllabus blueprint & weekly milestones",
+      "Lab exercise manuals & cloud sandbox configuration",
+      "Faculty enablement (FDP) prep materials"
+    ]
+  },
+  {
+    "step": "03",
+    "title": "Deliver Practical Training",
+    "phase": "Hands-On Execution",
+    "description": "Our technical trainers conduct hands-on lab sessions, live coding walkthroughs, and guided project development.",
+    "deliverables": [
+      "100% code-driven laboratory walkthroughs",
+      "Live mentor pull request evaluations",
+      "Interactive hackathons & sprint milestones"
+    ]
+  },
+  {
+    "step": "04",
+    "title": "Review Progress & Improve",
+    "phase": "Evaluation & Feedback",
+    "description": "We evaluate project outputs through quantitative rubrics, gather institutional feedback, and refine future iterations.",
+    "deliverables": [
+      "Quantitative competency rubrics & grading reports",
+      "Institutional stakeholder debrief",
+      "Long-term curriculum evolution roadmap"
+    ]
+  }
+]
