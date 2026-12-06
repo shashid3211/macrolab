@@ -1,0 +1,174 @@
+{
+  "id": "gen-agentic-ai",
+  "slug": "gen-agentic-ai-engineering",
+  "title": "Gen & Agentic AI Engineering",
+  "tagline": "Build end-to-end GenAI and Agentic AI applications using LLMs, RAG, tool calling and AI agents.",
+  "description": "A hands-on engineering program covering Python, backend APIs, SQL, Linux, cloud foundations, LLM architecture, Retrieval-Augmented Generation, agent orchestration, AI-driven DevOps and production AI practices.",
+  "duration": "6 Months",
+  "fee": 30000,
+  "trainingDuration": "5 Months – Intensive Training",
+  "projectDuration": "1 Month – End-to-End (E2E) Project Development",
+  "modules": [
+    {
+      "title": "Python: Basic to Advanced",
+      "topics": [
+        "Python fundamentals, data types, operators, conditions, loops, strings and I/O",
+        "Lists, tuples, sets, dictionaries, indexing, slicing and comprehensions",
+        "Functions, lambda, recursion, modules, packages and object-oriented programming",
+        "Exception handling, file handling, JSON/CSV, iterators, generators, decorators and regular expressions",
+        "Memory management, multithreading, multiprocessing, async/await and package management",
+        "Logging, debugging, Pytest, assertions and fixtures"
+      ]
+    },
+    {
+      "title": "FastAPI: Basic to Advanced",
+      "topics": [
+        "Backend development, client-server architecture, HTTP/HTTPS and REST APIs",
+        "FastAPI setup, routes, parameters, request/response models, Pydantic validation and CRUD",
+        "Exception handling, Swagger UI and dependency injection",
+        "PostgreSQL, SQLAlchemy ORM, models, relationships, sessions and Alembic migrations",
+        "JWT, OAuth2, password hashing, RBAC, middleware, background tasks, file operations, pagination, filtering and Redis caching"
+      ]
+    },
+    {
+      "title": "SQL: Basic to Advanced",
+      "topics": [
+        "Databases, DBMS, SQL vs NoSQL, relational concepts, tables, keys and data types",
+        "CREATE/ALTER/DROP, INSERT/UPDATE/DELETE, SELECT, filtering and ordering",
+        "Aggregate functions, GROUP BY, HAVING, joins, subqueries, UNION, CASE and NULL",
+        "CTEs, window functions, views, indexes, optimization and query execution plans",
+        "Transactions, ACID, stored procedures and functions",
+        "Data warehousing, OLAP/OLTP, data lakes, fact/dimension tables, star/snowflake schemas and SCD Type 1/2",
+        "ETL/ELT, transformations, incremental loads, validation and cleansing"
+      ]
+    },
+    {
+      "title": "Linux: Basic to Advanced",
+      "topics": [
+        "Linux architecture, distributions, kernel, shell, terminal, boot process and filesystem",
+        "Essential commands, files, search, text processing, pipes and redirection",
+        "Users, groups, permissions, processes, priorities, systemd and services",
+        "IP, DNS, ports, TCP/UDP, SSH, networking troubleshooting and firewall fundamentals",
+        "Package management, storage, filesystem mounting, disk usage and links",
+        "Logs, journalctl, cron, scheduling and environment variables",
+        "Troubleshooting CPU, memory, disk, processes, services, SSH, permissions, network and DNS; basic security practices"
+      ]
+    },
+    {
+      "title": "AWS Cloud DevOps",
+      "topics": [
+        "AWS fundamentals, IAM, EC2, S3, Lambda, RDS, networking, VPC and security groups",
+        "AWS CI/CD with CodePipeline and CodeBuild; ECS/EKS and serverless architectures",
+        "Infrastructure as Code with CloudFormation and Terraform",
+        "Cost optimization, multi-account governance, certification preparation, high availability, autoscaling, disaster recovery and AWS Traffic Manager"
+      ]
+    },
+    {
+      "title": "GitHub and GitHub Actions",
+      "topics": [
+        "Version control, Git architecture, commands, branches, merging, conflict resolution, stash, reset, revert, rebase and cherry-pick",
+        "GitHub repositories, clone/fork, pull requests, code reviews, issues, README, releases and permissions",
+        "GitHub Actions, YAML workflows, events, jobs, steps, runners, marketplace actions, secrets, artifacts and debugging",
+        "Automated testing, Docker image building, AWS deployment, Terraform integration, reusable workflows, caching and deployment approvals"
+      ]
+    },
+    {
+      "title": "Generative AI Fundamentals",
+      "topics": [
+        "Introduction to Artificial Intelligence, Machine Learning and Deep Learning",
+        "Generative AI fundamentals and Large Language Models (LLMs)",
+        "GPT and open-source models",
+        "Tokens and tokenization",
+        "Embeddings and vector representations",
+        "Context windows and model parameters",
+        "LLM inference and temperature",
+        "Prompt engineering fundamentals"
+      ]
+    },
+    {
+      "title": "LLM Architecture and RAG",
+      "topics": [
+        "LLM architecture fundamentals",
+        "Transformers and attention mechanism",
+        "Prompt design techniques",
+        "Function calling and tool calling",
+        "Retrieval-Augmented Generation (RAG)",
+        "Document chunking strategies",
+        "Vector databases",
+        "Semantic search and hybrid search",
+        "Reranking",
+        "RAG limitations and evaluation"
+      ]
+    },
+    {
+      "title": "Agentic AI Fundamentals",
+      "topics": [
+        "Introduction to Agentic AI; Generative AI vs Agentic AI",
+        "AI agent architecture",
+        "Agent reasoning and planning",
+        "Tool usage and execution",
+        "Agent memory and context management",
+        "State management",
+        "Single-agent vs multi-agent systems",
+        "Agent orchestration",
+        "LangChain and LangGraph fundamentals"
+      ]
+    },
+    {
+      "title": "Agentic AI in DevOps",
+      "topics": [
+        "Introduction to AI-driven DevOps",
+        "AI-assisted CI/CD pipelines",
+        "Intelligent log analysis",
+        "Automated incident detection",
+        "Root-cause analysis using AI",
+        "AI-powered infrastructure automation",
+        "Terraform code generation concepts",
+        "Cloud monitoring and observability using AI",
+        "AI-assisted troubleshooting",
+        "AI security and governance",
+        "Human-in-the-loop and approval workflows"
+      ]
+    },
+    {
+      "title": "Production AI Concepts and Best Practices",
+      "topics": [
+        "LLM evaluation fundamentals",
+        "Hallucinations and mitigation",
+        "Prompt injection and AI security",
+        "Guardrails and output validation",
+        "Model latency and performance",
+        "Token and cost optimization",
+        "AI monitoring and observability",
+        "Responsible AI and governance",
+        "Limitations and risks of autonomous agents"
+      ]
+    }
+  ],
+  "tools": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Linux",
+    "AWS",
+    "GitHub Actions",
+    "Docker",
+    "Terraform",
+    "LLMs",
+    "Prompt Engineering",
+    "Embeddings",
+    "Vector Databases",
+    "RAG",
+    "LangChain",
+    "LangGraph"
+  ],
+  "outcomes": [
+    "Build LLM-powered applications",
+    "Implement document retrieval and RAG workflows",
+    "Integrate function and tool calling",
+    "Design single-agent and multi-agent workflows",
+    "Apply evaluation, guardrails and AI security practices",
+    "Deliver an end-to-end GenAI application"
+  ]
+}

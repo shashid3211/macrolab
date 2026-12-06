@@ -1,0 +1,159 @@
+{
+  "id": "ai-cloud-data",
+  "slug": "ai-cloud-data-engineering",
+  "title": "AI & Cloud Data Engineering",
+  "tagline": "Design and build scalable, AI-ready data pipelines and modern data platforms.",
+  "description": "A practical pathway through Python, backend and API foundations, SQL, Linux, AWS and cloud data engineering with Snowflake, dbt and Apache Airflow, alongside Generative & Agentic AI concepts.",
+  "duration": "6 Months",
+  "fee": 30000,
+  "trainingDuration": "5 Months – Intensive Training",
+  "projectDuration": "1 Month – End-to-End (E2E) Project Development",
+  "modules": [
+    {
+      "title": "Python: Basic to Advanced",
+      "topics": [
+        "Python fundamentals, environment setup, variables, data types, operators, conditions, loops, strings and I/O",
+        "Lists, tuples, sets, dictionaries, indexing, slicing and comprehensions",
+        "Functions, lambda, recursion, modules, packages and object-oriented programming",
+        "Exception handling, files, JSON/CSV, iterators, generators, decorators and regular expressions",
+        "Memory management, multithreading, multiprocessing, async/await and package management",
+        "Logging, debugging, Pytest, assertions and fixtures"
+      ]
+    },
+    {
+      "title": "FastAPI: Basic to Advanced",
+      "topics": [
+        "Backend development, client-server architecture, HTTP/HTTPS, REST, methods and status codes",
+        "FastAPI setup, REST APIs, parameters, request/response models and Pydantic validation",
+        "CRUD, exceptions, Swagger UI and dependency injection",
+        "PostgreSQL, SQL queries, SQLAlchemy ORM, models, relationships, sessions and Alembic",
+        "JWT, OAuth2, password hashing, RBAC, middleware, background tasks, file upload/download, pagination, filtering and Redis caching"
+      ]
+    },
+    {
+      "title": "SQL: Basic to Advanced",
+      "topics": [
+        "Database/DBMS, SQL vs NoSQL, relational concepts, keys and data types",
+        "DDL, DML, SELECT, filtering, ordering, limits and operators",
+        "Aggregates, GROUP BY, HAVING, joins, subqueries, UNION, CASE and NULL handling",
+        "CTEs, window functions, views, indexes, optimization and query plans",
+        "Transactions, ACID, stored procedures and functions",
+        "Data warehousing, OLAP/OLTP, data lake vs warehouse, architecture, fact/dimension tables, star/snowflake schemas and SCD Type 1/2",
+        "ETL/ELT, transformation, full and incremental loads, validation and cleansing"
+      ]
+    },
+    {
+      "title": "Linux: Basic to Advanced",
+      "topics": [
+        "Linux architecture, distributions, kernel, shell, terminal, filesystem and users",
+        "Essential Linux commands, file operations, search, text processing, pipes and redirection",
+        "Users, groups, permissions, chmod, chown, processes, systemd and services",
+        "Networking, IP, DNS, TCP/UDP, SSH, troubleshooting commands and UFW",
+        "Package management, storage, mounts, disk monitoring and links",
+        "Logs, journalctl, cron, scheduling and environment variables",
+        "CPU, memory, disk, service, SSH, permission, network and DNS troubleshooting; basic security"
+      ]
+    },
+    {
+      "title": "AWS Cloud DevOps",
+      "topics": [
+        "AWS fundamentals, IAM, EC2, S3, Lambda, RDS, networking, VPC and security groups",
+        "AWS CI/CD with CodePipeline and CodeBuild",
+        "Containers and orchestration (ECS/EKS), serverless and event-driven architectures",
+        "Infrastructure as Code with CloudFormation and Terraform",
+        "Cost optimization, multi-account governance, certification preparation, high availability, autoscaling, disaster recovery and Route 53"
+      ]
+    },
+    {
+      "title": "GitHub and GitHub Actions",
+      "topics": [
+        "Git version control, architecture, commands, branches, merging, conflict resolution, stash, reset, revert, rebase and cherry-pick",
+        "GitHub repositories, clone/fork, branches, pull requests, reviews, issues, README, releases and permissions",
+        "GitHub Actions workflows, YAML, events, triggers, jobs, steps, runners, secrets, artifacts and debugging",
+        "Pytest automation, Docker image build/publish, AWS deployment, Terraform integration, reusable workflows, caching, approvals and CI/CD security"
+      ]
+    },
+    {
+      "title": "Cloud Data Engineering – Snowflake",
+      "topics": [
+        "Introduction to Snowflake and its architecture",
+        "Storage, compute and cloud services layers",
+        "Virtual warehouses and warehouse sizing",
+        "Databases, schemas, tables and views",
+        "Structured and semi-structured data (JSON and VARIANT)",
+        "Internal and external stages; CSV, JSON and Parquet file formats",
+        "Data loading using COPY INTO and Snowpipe fundamentals",
+        "Time Travel and Zero-Copy Cloning",
+        "Micro-partitions, partition pruning, query profile and performance optimization",
+        "Streams and Tasks; incremental loading and Change Data Capture (CDC)",
+        "RBAC and role management; cost optimization"
+      ]
+    },
+    {
+      "title": "dbt",
+      "topics": [
+        "Introduction to dbt and ELT architecture; dbt Core vs dbt Cloud",
+        "Project structure and configuration; models and model dependencies",
+        "Sources and source() function; ref() function and model DAG",
+        "View, Table, Incremental and Ephemeral materializations",
+        "Staging, Intermediate and Mart models",
+        "Generic and Singular tests; data quality checks",
+        "Jinja templating, Macros, Seeds and Snapshots",
+        "Incremental models and Slowly Changing Dimensions (SCD)",
+        "dbt documentation, lineage and essential CLI commands"
+      ]
+    },
+    {
+      "title": "Apache Airflow",
+      "topics": [
+        "Introduction to Apache Airflow, architecture and components",
+        "DAG fundamentals, tasks and task dependencies",
+        "Python, Bash and Empty operators; Task Flow API",
+        "Scheduling and Cron expressions; catchup and backfill",
+        "Sensors, XCom, variables and connections",
+        "Trigger rules, branching, retries and error handling",
+        "Logging, monitoring, executors and workers",
+        "Dynamic Task Mapping; integrating Airflow with dbt and Snowflake"
+      ]
+    },
+    {
+      "title": "Generative & Agentic AI",
+      "topics": [
+        "AI, ML, deep learning, Generative AI, LLMs, GPT and open-source models",
+        "Tokens, embeddings, vector representations, context windows, inference and prompt engineering",
+        "Transformers, attention, function/tool calling and Retrieval-Augmented Generation",
+        "Chunking, vector databases, semantic/hybrid search, reranking and RAG evaluation",
+        "Agent architecture, reasoning, planning, tools, memory, state, multi-agent systems and orchestration",
+        "LangChain and LangGraph fundamentals",
+        "AI-assisted CI/CD, log analysis, incident detection, root-cause analysis and AI-powered infrastructure automation",
+        "LLM evaluation, hallucinations, prompt injection, guardrails, performance, token/cost optimization, monitoring and responsible AI"
+      ]
+    }
+  ],
+  "tools": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Linux",
+    "AWS",
+    "GitHub Actions",
+    "Snowflake",
+    "dbt",
+    "Apache Airflow",
+    "Docker",
+    "Terraform",
+    "Generative AI",
+    "RAG",
+    "LangChain",
+    "LangGraph"
+  ],
+  "outcomes": [
+    "Build data ingestion and transformation workflows",
+    "Model analytics-ready data with dbt",
+    "Orchestrate workflows using Apache Airflow",
+    "Work with Snowflake storage, compute and loading",
+    "Apply data quality and incremental processing concepts",
+    "Deliver an end-to-end cloud data engineering project"
+  ]
+}

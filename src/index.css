@@ -1,45 +1,4 @@
 @import "tailwindcss";
-
-@layer base {
-  :root {
-    --bg-primary: #101426;
-    --bg-secondary: #252C46;
-    --accent-primary: #7966EF;
-    --accent-secondary: #34B8D4;
-    --bg-light: #F7F8FC;
-    --text-white: #FFFFFF;
-    --text-muted: #A8AFC2;
-  }
-
-  body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: #101426;
-    color: #FFFFFF;
-    overflow-x: hidden;
-  }
-
-  h1, h2, h3, h4, h5, h6, .font-heading {
-    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-  }
-
-  code, pre, .font-mono {
-    font-family: 'JetBrains Mono', monospace;
-  }
-}
-
-/* Custom utility glow and hairline border helpers */
-.border-subtle {
-  border-color: rgba(255, 255, 255, 0.08);
-}
-
-.border-accent {
-  border-color: rgba(121, 102, 239, 0.3);
-}
-
-.bg-radial-hero {
-  background: radial-gradient(circle at 50% 0%, rgba(121, 102, 239, 0.15) 0%, rgba(52, 184, 212, 0.05) 45%, rgba(16, 20, 38, 0) 70%);
-}
-
-.bg-radial-card {
-  background: radial-gradient(circle at 80% 20%, rgba(121, 102, 239, 0.08) 0%, rgba(37, 44, 70, 0.6) 80%);
-}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172033;background:#f7f9fc;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:#f7f9fc;color:#172033}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+.ml-shell{min-height:100vh;background:#f7f9fc;color:#172033}.ml-container{width:min(1180px,calc(100% - 40px));margin-inline:auto}.ml-gradient{background:linear-gradient(120deg,#0a1740 0%,#102b64 55%,#164c83 100%)}.ml-card{background:#fff;border:1px solid #e6eaf2;border-radius:22px;box-shadow:0 14px 40px rgba(20,36,70,.06)}.ml-muted{color:#65718a}.ml-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:700;transition:.2s}.ml-btn-primary{color:white;background:linear-gradient(100deg,#087dbd,#6655e8);box-shadow:0 8px 22px #245dc52b}.ml-btn-primary:hover{transform:translateY(-1px);filter:brightness(1.06)}.ml-btn-outline{border:1px solid #d8deeb;background:white;color:#1c2a46}.ml-input{width:100%;border:1px solid #dce2ed;border-radius:11px;padding:12px 14px;outline:none;background:white;color:#172033}.ml-input:focus{border-color:#398bd3;box-shadow:0 0 0 3px #398bd31c}.ml-section{padding:76px 0}.ml-chip{display:inline-flex;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;background:#eaf4ff;color:#1764a4}.ml-chat-panel{box-shadow:0 24px 70px rgba(13,30,64,.22)}@media(max-width:640px){.ml-container{width:min(100% - 28px,1180px)}.ml-section{padding:54px 0}}
