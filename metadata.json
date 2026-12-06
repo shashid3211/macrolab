@@ -1,6 +1,11 @@
 {
-  "name": "MacroLab — Technology Education & Industry Enablement",
-  "description": "Building the next generation of technology talent. From classroom coding with Edverse to advanced AI engineering, LLM systems, Agentic AI, and Cloud DevOps in Belagavi, Karnataka.",
+  "name": "MacroLab Advanced Programs",
+  "description": "Industry-ready AI and Cloud career programs for freshers: AI & Cloud DevOps Engineering, AI & Cloud Data Engineering, and Gen & Agentic AI Engineering.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "Advanced AI and Cloud career training",
+    "Runtime-editable program curricula",
+    "Curriculum advisor chatbot",
+    "EmailJS enquiry notifications"
+  ]
 }

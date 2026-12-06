@@ -1,0 +1,40 @@
+{
+  "brand": "MacroLab",
+  "headline": "Industry-Ready AI & Cloud Career Programs",
+  "subheadline": "Comprehensive, hands-on training for freshers",
+  "duration": "6 Months",
+  "fee": 30000,
+  "currency": "INR",
+  "training": "5 Months – Intensive Training",
+  "project": "1 Month – End-to-End (E2E) Project Development",
+  "moneyBackDays": 15,
+  "hackathonPrize": 75000,
+  "batchStarts": "Jan 12",
+  "contactPhone": "8431795838",
+  "contactEmail": "contact@macrolab.net.in",
+  "benefits": [
+    {
+      "title": "15-Day Money-Back Guarantee",
+      "description": "Not satisfied with the classes? Get a full refund within 15 days, no questions asked."
+    },
+    {
+      "title": "Hackathon – Win Up to ₹75,000",
+      "description": "Build real-world solutions, showcase your skills, and compete for cash prizes up to ₹75,000. Minimum 80% attendance is mandatory to be eligible."
+    },
+    {
+      "title": "Individual Mock Interviews",
+      "description": "One-on-one mock interviews with industry professionals after every module."
+    },
+    {
+      "title": "Profile, Resume & Job Assistance",
+      "description": "Build a job-ready resume, optimize your LinkedIn profile, and get dedicated job assistance."
+    }
+  ],
+  "audience": [
+    "Designed for Freshers",
+    "Hands-on Projects",
+    "Real-World Use Cases",
+    "Industry-Standard Tools & Technologies",
+    "Job-Ready Skills"
+  ]
+}

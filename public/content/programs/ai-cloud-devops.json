@@ -1,0 +1,153 @@
+{
+  "id": "ai-cloud-devops",
+  "slug": "ai-cloud-devops-engineering",
+  "title": "AI & Cloud DevOps Engineering",
+  "tagline": "Build, automate and deploy AI-powered cloud solutions.",
+  "description": "A practical engineering program covering Python, backend APIs, SQL, Linux, AWS cloud infrastructure, Terraform, Docker, GitHub Actions and production-oriented Generative & Agentic AI concepts.",
+  "duration": "6 Months",
+  "fee": 30000,
+  "trainingDuration": "5 Months – Intensive Training",
+  "projectDuration": "1 Month – End-to-End (E2E) Project Development",
+  "modules": [
+    {
+      "title": "Python: Basic to Advanced",
+      "topics": [
+        "Python fundamentals: installation, variables, data types, operators, type casting, conditionals, loops, strings, input and output",
+        "Lists, tuples, sets, dictionaries, indexing, slicing and comprehensions",
+        "Functions, parameters, lambda, recursion, modules and packages",
+        "Object-oriented programming: classes, objects, constructors, inheritance, polymorphism, encapsulation and abstraction",
+        "Exception handling, file handling, JSON and CSV processing, iterators, generators, decorators and regular expressions",
+        "Map, filter, reduce, memory management, multithreading, multiprocessing and asynchronous programming",
+        "Virtual environments, package management, logging, debugging, Pytest, assertions and fixtures"
+      ]
+    },
+    {
+      "title": "FastAPI: Basic to Advanced",
+      "topics": [
+        "Backend development, client-server architecture, HTTP/HTTPS and REST API architecture",
+        "HTTP methods, status codes, JSON and request-response cycle",
+        "Python functions, classes, type hints and async/await",
+        "FastAPI installation, project setup, REST APIs, path and query parameters",
+        "Request and response models, Pydantic validation, CRUD, exception handling and Swagger UI",
+        "Dependency injection, PostgreSQL, SQLAlchemy ORM, models, relationships and database sessions",
+        "Alembic migrations, JWT, OAuth2, password hashing, RBAC, middleware, background tasks, file handling, pagination, filtering and Redis caching"
+      ]
+    },
+    {
+      "title": "SQL: Basic to Advanced",
+      "topics": [
+        "Database and DBMS fundamentals, SQL vs NoSQL, relational concepts, tables, keys and data types",
+        "CREATE, ALTER, DROP, INSERT, UPDATE, DELETE, SELECT, DISTINCT, WHERE, ORDER BY, LIMIT and filtering",
+        "Aggregate functions, GROUP BY, HAVING, joins, subqueries, UNION, CASE, NULL, string/date functions and constraints",
+        "CTEs, window functions, PARTITION BY, views, indexes and optimization",
+        "Stored procedures and functions, transactions, ACID properties and query execution plans",
+        "Data warehousing, OLAP vs OLTP, data lakes, fact and dimension tables, star and snowflake schemas, SCD Type 1 and 2",
+        "ETL/ELT, transformation, full vs incremental loads, validation and cleansing"
+      ]
+    },
+    {
+      "title": "Linux: Basic to Advanced",
+      "topics": [
+        "Linux architecture, distributions, kernel, shell, terminal, boot process, filesystem hierarchy and users",
+        "Essential commands, file operations, search, text processing, pipes and redirection",
+        "Users, groups, sudo, file permissions, chmod, chown and system account files",
+        "Processes, PID/PPID, ps, top, htop, kill, priorities, systemd and services",
+        "IP addressing, DNS, ports, TCP/UDP, SSH, network troubleshooting and UFW firewall",
+        "APT and YUM/DNF, package updates, storage, filesystems, mounts, disk monitoring and links",
+        "Logs, journalctl, cron, scheduling and environment variables",
+        "Troubleshooting CPU, memory, disk, processes, services, SSH, permissions, networking and DNS; basic security practices"
+      ]
+    },
+    {
+      "title": "AWS Cloud DevOps",
+      "topics": [
+        "AWS fundamentals, IAM and access management; EC2, S3, Lambda and RDS",
+        "Networking, VPC, security groups, CodePipeline and CodeBuild",
+        "Containers and orchestration with ECS and EKS; serverless and event-driven architectures",
+        "Infrastructure as Code with CloudFormation and Terraform; cost optimization and multi-account governance",
+        "AWS Solutions Architect certification preparation; fault tolerance, high availability, autoscaling, disaster recovery and Route 53"
+      ]
+    },
+    {
+      "title": "Terraform Fundamentals and Core Concepts",
+      "topics": [
+        "Infrastructure as Code, Terraform architecture, workflow, installation and CLI",
+        "HCL, providers, resources, data sources, variables, outputs and tfvars",
+        "init, plan, apply and destroy; dependencies and state management",
+        "Local/remote state, state locking, S3 backend and Terraform modules",
+        "count, for_each, conditional expressions, lifecycle management and workspaces"
+      ]
+    },
+    {
+      "title": "AWS Infrastructure Provisioning and Terraform Automation",
+      "topics": [
+        "IAM users, roles and policies; VPC, public/private subnets, gateways, route tables and security groups",
+        "EC2, S3, Application Load Balancer, Auto Scaling Groups and RDS",
+        "Reusable modules and Dev/QA/Production environment management",
+        "Git/GitHub integration, GitHub Actions, deployment automation, validation and formatting",
+        "Sensitive variables, drift detection and Terraform security best practices"
+      ]
+    },
+    {
+      "title": "Docker: Basic to Advanced",
+      "topics": [
+        "Containerization, VMs vs containers, Docker architecture, engine, images and containers",
+        "Dockerfile instructions, image builds, layers, caching, multi-stage builds, optimization and publishing",
+        "Volumes, bind mounts, persistent storage, bridge/host/overlay networks, port mapping and troubleshooting",
+        "Docker Compose, YAML, multi-container services, environment variables, dependencies, health checks and deployment",
+        "Resource limits, monitoring, logs, security, non-root execution, Trivy scanning, troubleshooting and Docker Swarm fundamentals",
+        "GitHub Actions, automated image builds, Docker Hub, CI/CD and deployment on AWS EC2"
+      ]
+    },
+    {
+      "title": "Git, GitHub and GitHub Actions",
+      "topics": [
+        "Version control, Git architecture, repository management, add/commit/push/pull, branches, merges and conflict resolution",
+        "Stash, reset, revert, rebase and cherry-pick",
+        "GitHub repositories, clone/fork, pull requests, code reviews, issues, projects, README, releases and permissions",
+        "GitHub Actions architecture, YAML workflows, events, triggers, jobs, steps, runners, actions, secrets and artifacts",
+        "Automated Pytest, Docker build/publish, AWS deployment, Terraform integration, reusable workflows, caching, approvals and CI/CD security"
+      ]
+    },
+    {
+      "title": "Generative & Agentic AI",
+      "topics": [
+        "AI, ML, deep learning and Generative AI fundamentals; LLMs, GPT and open-source models",
+        "Tokens, tokenization, embeddings, vector representations, context windows, model parameters, inference and temperature",
+        "Prompt engineering, transformer architecture, attention, function/tool calling and RAG",
+        "Document chunking, vector databases, semantic/hybrid search, reranking and RAG evaluation",
+        "Agentic AI, agent architecture, reasoning, planning, tools, memory, state, single/multi-agent systems and orchestration",
+        "LangChain and LangGraph fundamentals",
+        "AI-driven DevOps, AI-assisted CI/CD, log analysis, incident detection, root-cause analysis and infrastructure automation",
+        "AI security, governance, human-in-the-loop approvals, evaluation, hallucination mitigation, prompt injection, guardrails, latency, cost optimization and observability"
+      ]
+    }
+  ],
+  "tools": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Alembic",
+    "Redis",
+    "Linux",
+    "AWS",
+    "Terraform",
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Pytest",
+    "Generative AI",
+    "RAG",
+    "LangChain",
+    "LangGraph"
+  ],
+  "outcomes": [
+    "Build backend services and REST APIs",
+    "Provision and automate AWS infrastructure",
+    "Containerize and deploy applications",
+    "Create CI/CD workflows",
+    "Apply AI-assisted DevOps and troubleshooting concepts",
+    "Deliver an end-to-end engineering project"
+  ]
+}
