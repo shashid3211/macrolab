@@ -42,18 +42,31 @@ const programMeta = [
 ];
 const emailConfig = {
   service: import.meta.env.VITE_EMAILJS_SERVICE_ID,
-  template: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+  adminTemplate: import.meta.env.VITE_EMAILJS_ADMIN_TEMPLATE_ID || import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+  autoReplyTemplate: import.meta.env.VITE_EMAILJS_AUTOREPLY_TEMPLATE_ID,
   key: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
   to: import.meta.env.VITE_EMAILJS_TO_EMAIL || 'contact@macrolab.net.in'
 };
-function sendNotice(params: Record<string, string>) {
-  if (!emailConfig.service || !emailConfig.template || !emailConfig.key) {
+async function sendNotice(params: Record<string, string>) {
+  if (!emailConfig.service || !emailConfig.adminTemplate || !emailConfig.key) {
     throw new Error('Enquiry email is not configured yet. Please contact MacroLab by phone or email.');
   }
-  return emailjs.send(emailConfig.service, emailConfig.template, {
+  const shared = {
     to_name: 'MacroLab Admissions', to_email: emailConfig.to, ...params,
     site_url: window.location.origin, reply_to: params.from_email
-  }, emailConfig.key);
+  };
+  await emailjs.send(emailConfig.service, emailConfig.adminTemplate, shared, emailConfig.key);
+  if (emailConfig.autoReplyTemplate && params.from_email) {
+    try {
+      await emailjs.send(emailConfig.service, emailConfig.autoReplyTemplate, {
+        ...shared, visitor_name: params.from_name, visitor_email: params.from_email,
+        visitor_reply_to: params.from_email
+      }, emailConfig.key);
+    } catch (error) {
+      // The admin notification is the primary delivery; an auto-reply failure must not lose the enquiry.
+      console.warn('MacroLab visitor auto-reply could not be sent.', error);
+    }
+  }
 }
 function ImageFrame({ src, alt, className = '' }: { src: string; alt: string; className?: string }) {
   const [failed, setFailed] = useState(false);
