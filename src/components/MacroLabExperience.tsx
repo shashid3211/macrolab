@@ -55,13 +55,17 @@ async function sendNotice(params: Record<string, string>) {
     to_name: 'MacroLab Admissions', to_email: emailConfig.to, ...params,
     site_url: window.location.origin, reply_to: params.from_email
   };
-  await emailjs.send(emailConfig.service, emailConfig.adminTemplate, shared, emailConfig.key);
+  await emailjs.send(emailConfig.service, emailConfig.adminTemplate, shared, {
+    publicKey: emailConfig.key.trim()
+  });
   if (emailConfig.autoReplyTemplate && params.from_email) {
     try {
       await emailjs.send(emailConfig.service, emailConfig.autoReplyTemplate, {
         ...shared, visitor_name: params.from_name, visitor_email: params.from_email,
         visitor_reply_to: params.from_email
-      }, emailConfig.key);
+      }, {
+        publicKey: emailConfig.key.trim()
+      });
     } catch (error) {
       // The admin notification is the primary delivery; an auto-reply failure must not lose the enquiry.
       console.warn('MacroLab visitor auto-reply could not be sent.', error);
