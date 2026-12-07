@@ -65,6 +65,7 @@ function safe(value: string) {
 
 export function MacroLabExperience() {
   const [settings, setSettings] = useState<Settings | null>(null);
+  const [faqs, setFaqs] = useState<{ question: string; answer: string }[]>([]);
   const [programs, setPrograms] = useState<Program[]>([]);
   const [selected, setSelected] = useState('');
   const [expanded, setExpanded] = useState<number[]>([]);
@@ -95,11 +96,14 @@ export function MacroLabExperience() {
     let active = true;
     Promise.all([
       fetch('/content/site/settings.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Settings unavailable'); return r.json(); }),
-      ...programFiles.map(url => fetch(url, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Program content unavailable'); return r.json(); }))
-    ]).then(([s, ...items]) => {
+      ...programFiles.map(url => fetch(url, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Program content unavailable'); return r.json(); })),
+      fetch('/content/site/faqs.json', { cache: 'no-store' }).then(r => { if (!r.ok) return []; return r.json(); }).catch(() => [])
+    ]).then(([s, ...loaded]) => {
       if (!active) return;
+      const items = loaded.slice(0, 3);
       setSettings(s);
       setPrograms(items);
+      setFaqs(loaded[3] || []);
       setSelected(items[0]?.id || '');
     }).catch(() => {
       if (active) setContactStatus('Program information could not be loaded. Please refresh the page.');
@@ -219,6 +223,7 @@ export function MacroLabExperience() {
           <button onClick={() => go('programs')} className="transition hover:text-blue-700">Programs</button>
           <button onClick={() => go('journey')} className="transition hover:text-blue-700">Learning journey</button>
           <button onClick={() => go('approach')} className="transition hover:text-blue-700">Why MacroLab</button>
+          <button onClick={() => go('faq')} className="transition hover:text-blue-700">FAQ</button>
           <button onClick={() => go('contact')} className="transition hover:text-blue-700">Contact</button>
         </nav>
         <div className="hidden lg:block"><button onClick={() => go('contact')} className="inline-flex items-center gap-2 rounded-full bg-[#132c59] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-blue-950/10 transition hover:-translate-y-0.5 hover:bg-blue-800">Talk to our team <ArrowUpRight size={16}/></button></div>
@@ -378,6 +383,26 @@ export function MacroLabExperience() {
           })}</div>
           <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">{(settings?.audience || []).map(x => <div key={x} className="flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-3 text-xs font-bold text-slate-600"><Check size={15} className="shrink-0 text-emerald-700"/>{x}</div>)}</div>
           <p className="mt-5 text-[11px] leading-5 text-slate-500">Hackathon prize eligibility is subject to a minimum 80% attendance requirement. Career assistance does not constitute a job or placement guarantee.</p>
+        </div>
+      </section>
+
+      <section id="faq" className="scroll-mt-20 bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-[1000px] px-5 sm:px-8">
+          <div className="max-w-2xl">
+            <p className="text-[11px] font-extrabold uppercase tracking-[.2em] text-blue-700">Frequently asked questions</p>
+            <h2 className="mt-4 text-3xl font-semibold tracking-[-.04em] text-[#101a2e] sm:text-4xl">A few things you may want to know.</h2>
+            <p className="mt-4 text-sm leading-7 text-slate-500">Find answers about MacroLab's advanced engineering programs, learning structure and learner support.</p>
+          </div>
+          <div className="mt-9 divide-y divide-slate-200 border-y border-slate-200">
+            {faqs.map((faq, index) => <details key={faq.question} className="group py-5" open={index === 0}>
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-sm font-bold text-[#14213a] marker:content-none sm:text-base">
+                <span>{faq.question}</span>
+                <ChevronDown size={18} className="shrink-0 text-slate-500 transition group-open:rotate-180"/>
+              </summary>
+              <p className="max-w-3xl pt-4 pr-8 text-sm leading-7 text-slate-600">{faq.answer}</p>
+            </details>)}
+          </div>
+          <p className="mt-6 text-xs text-slate-500">Need more information? <button onClick={() => go('contact')} className="font-bold text-blue-800 underline underline-offset-4">Contact the MacroLab team.</button></p>
         </div>
       </section>
 
