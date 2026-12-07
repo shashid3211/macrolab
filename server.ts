@@ -3,10 +3,12 @@ import dotenv from 'dotenv';
 import path from 'path';
 import {fileURLToPath} from 'url';
 import OpenAI from 'openai';
+import cmsRouter from './cms';
 dotenv.config();
 const __filename=fileURLToPath(import.meta.url),__dirname=path.dirname(__filename);
 const app=express(),port=process.env.PORT||3000;
 app.use(express.json({limit:'1mb'}));
+app.use('/api', cmsRouter);
 app.post('/api/contact',(req:Request,res:Response)=>{
  const {fullName,email,phone,category,message}=req.body;
  if(!fullName||!email||!phone||!category||!message)return res.status(400).json({error:'Please provide name, email, mobile number, category and message.'});
