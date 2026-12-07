@@ -3,8 +3,9 @@ import dotenv from 'dotenv';
 import path from 'path';
 import {fileURLToPath} from 'url';
 import OpenAI from 'openai';
-import cmsRouter from './cms';
 dotenv.config();
+// Load CMS only after dotenv so its server-side configuration is available at module initialization.
+const { default: cmsRouter } = await import('./cms');
 const __filename=fileURLToPath(import.meta.url),__dirname=path.dirname(__filename);
 const app=express(),port=process.env.PORT||3000;
 app.use(express.json({limit:'1mb'}));
