@@ -15,7 +15,6 @@ const sessions = new Map<string, number>();
 const loginAttempts = new Map<string, { count: number; until: number }>();
 const cookieName = 'macrolab_cms_session';
 const sessionTtlMs = 8 * 60 * 60 * 1000;
-const allowedDocs = new Set(['site/settings.json', 'site/faqs.json']);
 
 function safeSlug(value: string) {
   return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value) && value.length <= 80;
@@ -112,6 +111,15 @@ async function readPublicProgramList() {
 }
 
 router.use(async (_req, _res, next) => { try { await ensureSeeded(); next(); } catch (error) { next(error); } });
+router.use('/admin', (req, res, next) => {
+  if (!['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method)) return next();
+  const origin = req.get('origin');
+  const host = req.get('host');
+  try {
+    if (!origin || !host || new URL(origin).host !== host) return res.status(403).json({ error: 'Cross-origin request blocked.' });
+  } catch { return res.status(403).json({ error: 'Invalid request origin.' }); }
+  next();
+});
 
 router.get('/content/programs', async (_req, res) => {
   try { res.setHeader('Cache-Control', 'no-store'); res.json(await readPublicProgramList()); }
