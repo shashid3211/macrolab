@@ -20,11 +20,6 @@ type Settings = {
 };
 type ChatMessage = { role: 'user' | 'assistant'; content: string };
 
-const programFiles = [
-  '/content/programs/ai-cloud-devops.json',
-  '/content/programs/ai-cloud-data.json',
-  '/content/programs/gen-agentic-ai.json'
-];
 const media = {
   hero: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1500&q=88',
   devops: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=85',
@@ -95,15 +90,14 @@ export function MacroLabExperience() {
   useEffect(() => {
     let active = true;
     Promise.all([
-      fetch('/content/site/settings.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Settings unavailable'); return r.json(); }),
-      ...programFiles.map(url => fetch(url, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Program content unavailable'); return r.json(); })),
-      fetch('/content/site/faqs.json', { cache: 'no-store' }).then(r => { if (!r.ok) return []; return r.json(); }).catch(() => [])
-    ]).then(([s, ...loaded]) => {
+      fetch('/api/content/site/settings', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Settings unavailable'); return r.json(); }),
+      fetch('/api/content/programs', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('Program content unavailable'); return r.json(); }),
+      fetch('/api/content/site/faqs', { cache: 'no-store' }).then(r => { if (!r.ok) return []; return r.json(); }).catch(() => [])
+    ]).then(([s, items, faqItems]) => {
       if (!active) return;
-      const items = loaded.slice(0, 3);
       setSettings(s);
       setPrograms(items);
-      setFaqs(loaded[3] || []);
+      setFaqs(faqItems || []);
       setSelected(items[0]?.id || '');
     }).catch(() => {
       if (active) setContactStatus('Program information could not be loaded. Please refresh the page.');
