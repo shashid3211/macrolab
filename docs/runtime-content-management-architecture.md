@@ -84,3 +84,60 @@ The deployment must mount/preserve the data directory across releases and contai
 - A deployment does not erase admin changes.
 - Invalid content cannot corrupt the live content file.
 - Public visitors cannot read drafts or access admin write endpoints.
+
+
+## Phase 2 implementation notes
+
+The current implementation adds a runtime CMS API in `cms.ts` and mounts it under `/api`.
+
+### Public endpoints
+- `GET /api/content/programs` — returns published program documents discovered from persistent storage.
+- `GET /api/content/site/settings` — returns public website settings.
+- `GET /api/content/site/faqs` — returns public FAQs.
+
+### Admin endpoints
+- `POST /api/admin/login` — authenticates the configured administrator and issues an HttpOnly, SameSite=Strict session cookie.
+- `POST /api/admin/logout` — invalidates the current process session.
+- `GET /api/admin/me` — checks the current session.
+- `GET /api/admin/content` — returns settings, FAQs and all programs including drafts.
+- `PUT /api/admin/content/settings` and `PUT /api/admin/content/faqs` — validates and saves global content.
+- `POST /api/admin/programs` — creates a program document.
+- `PUT /api/admin/programs/:id` — updates a program document.
+- `DELETE /api/admin/programs/:id` — unpublishes a program without deleting its content.
+
+All admin mutations require a valid session and a same-origin request. Login attempts are rate-limited in process. Passwords are verified using Node.js scrypt hashes. Session signing requires a separate secret.
+
+### Admin UI
+- `/admin` — login and CMS dashboard.
+- Programs can be created from a copy of the first existing program, edited as JSON, and published by setting `published: true` and removing `status: "draft"`.
+- FAQs and settings are edited as JSON documents.
+- This is an initial technical CMS editor, not yet a polished form-based content authoring experience. Media library and SEO editor remain later phases.
+
+### Server configuration
+
+Generate a password hash locally:
+```bash
+npm run cms:password
+```
+
+Set the generated hash and these server-only environment variables:
+- `CMS_ADMIN_EMAIL`
+- `CMS_ADMIN_PASSWORD_HASH`
+- `CMS_SESSION_SECRET` (generate with `openssl rand -hex 32`)
+- `MACROLAB_DATA_DIR` (absolute persistent path, e.g. `/var/lib/macrolab`)
+
+Do not put these values in any `VITE_*` variable or commit real values to Git.
+
+### Persistence and deployment
+
+Mount `MACROLAB_DATA_DIR` as a persistent volume in Docker or preserve it outside the release directory on a VPS. The first startup seeds missing documents from `public/content`; existing runtime documents are never overwritten by seed files. Backups are written under `MACROLAB_DATA_DIR/backups`.
+
+The session store is currently in process memory: a server restart invalidates existing admin sessions, which is safe but requires signing in again. For multiple application replicas, replace it with a shared session store before scaling horizontally.
+
+### Remaining production gates
+
+- Build and TypeScript checks.
+- API tests for login, rate limiting, origin rejection, schema validation, backup/atomic writes, unpublished content filtering and restart persistence.
+- Browser testing of `/admin` and public updates.
+- Confirm Docker/VPS volume mounts and HTTPS cookie behaviour.
+- Add CSRF and session integration tests and consider a shared persistent session store if deploying multiple replicas.
