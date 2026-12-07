@@ -6,7 +6,9 @@ type Content = { settings: Record<string, any>; faqs: any[]; programs: Program[]
 type Tab = 'programs' | 'faqs' | 'settings';
 
 async function request(url: string, init?: RequestInit) {
-  const response = await fetch(url, { credentials: 'same-origin', ...init, headers: { 'Content-Type': 'application/json', ...(init?.headers || {}) } });
+  const headers = new Headers(init?.headers);
+  if (!headers.has('Content-Type')) headers.set('Content-Type', 'application/json');
+  const response = await fetch(url, { credentials: 'same-origin', ...init, headers });
   const body = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(body.error || 'Request failed.');
   return body;
