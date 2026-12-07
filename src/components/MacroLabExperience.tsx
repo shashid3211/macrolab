@@ -230,7 +230,7 @@ export function MacroLabExperience() {
         <button onClick={() => setMobileMenu(v => !v)} aria-label="Toggle navigation" className="rounded-xl border border-slate-200 p-2.5 text-slate-800 lg:hidden">{mobileMenu ? <X/> : <Menu/>}</button>
       </div>
       {mobileMenu && <nav className="grid gap-1 border-t border-slate-100 bg-white px-5 py-4 text-left text-sm font-semibold text-slate-700 shadow-xl lg:hidden">
-        {['Programs', 'Learning journey', 'Why MacroLab', 'Contact'].map((item, i) => <button key={item} onClick={() => go(['programs','journey','approach','contact'][i])} className="rounded-xl px-3 py-3 text-left hover:bg-slate-50">{item}</button>)}
+        {['Programs', 'Learning journey', 'Why MacroLab', 'FAQ', 'Contact'].map((item, i) => <button key={item} onClick={() => go(['programs','journey','approach','faq','contact'][i])} className="rounded-xl px-3 py-3 text-left hover:bg-slate-50">{item}</button>)}
         <button onClick={() => { setMobileMenu(false); setAdvisorOpen(true); }} className="mt-2 rounded-xl bg-[#132c59] px-4 py-3 text-left font-bold text-white">Ask the curriculum advisor</button>
       </nav>}
     </header>
