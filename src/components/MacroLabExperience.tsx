@@ -301,9 +301,24 @@ export function MacroLabExperience() {
         </div>
       </section>
 
-      {current && <section id="curriculum-detail" className="scroll-mt-20 bg-[#0b1933] py-20 text-white sm:py-24">
-        <div className="mx-auto grid max-w-[1280px] gap-12 px-5 sm:px-8 lg:grid-cols-[.78fr_1.22fr]">
-          <div className="lg:sticky lg:top-32 lg:self-start">
+      {current && <section id="curriculum-detail" className="scroll-mt-20 bg-[#0b1933] py-14 text-white sm:py-16">
+        <div className="mx-auto max-w-[1280px] px-5 sm:px-8">
+          <div className="mb-8">
+            <p className="text-[11px] font-extrabold uppercase tracking-[.2em] text-cyan-300">Choose a program</p>
+            <div role="tablist" aria-label="Choose a curriculum" className="mt-4 grid grid-cols-1 gap-2 rounded-2xl border border-white/10 bg-white/[.035] p-2 sm:grid-cols-3">
+              {programs.map((p, i) => {
+                const active = p.id === current.id;
+                const Icon = programMeta[i]?.icon || Code2;
+                return <button key={p.id} type="button" role="tab" aria-selected={active} onClick={() => selectProgram(p.id)} className={'flex min-h-12 items-center gap-3 rounded-xl px-3 py-3 text-left text-xs font-bold transition sm:px-4 sm:text-sm ' + (active ? 'bg-cyan-300 text-[#08162f] shadow-lg shadow-cyan-950/20' : 'text-slate-300 hover:bg-white/[.08] hover:text-white')}>
+                  <Icon size={18} className="shrink-0"/>
+                  <span className="min-w-0 leading-snug">{p.title}</span>
+                  {active && <Check size={16} className="ml-auto shrink-0"/>}
+                </button>;
+              })}
+            </div>
+          </div>
+          <div className="grid gap-10 lg:grid-cols-[.78fr_1.22fr]">
+          <div className="lg:sticky lg:top-28 lg:self-start">
             <p className="text-[11px] font-extrabold uppercase tracking-[.2em] text-cyan-300">Inside the curriculum</p>
             <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-4xl">{current.title}</h2>
             <p className="mt-5 text-sm leading-7 text-slate-300">{current.description}</p>
@@ -312,9 +327,9 @@ export function MacroLabExperience() {
               <div className="rounded-2xl border border-white/10 bg-white/[.06] p-4"><span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Modules</span><b className="mt-2 block text-lg">{current.modules.length} Modules</b></div>
             </div>
             <div className="mt-6 rounded-2xl border border-cyan-200/20 bg-cyan-200/[.07] p-5"><div className="flex items-center gap-3 text-cyan-200"><Terminal size={19}/><b className="text-sm">Technology stack</b></div><div className="mt-4 flex flex-wrap gap-2">{current.tools.map(t => <span key={t} className="rounded-lg border border-white/10 bg-white/[.07] px-3 py-2 text-[11px] text-slate-200">{t}</span>)}</div></div>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
-              <button onClick={() => openDownload(current.id)} className="inline-flex items-center justify-center gap-2 rounded-full bg-cyan-300 px-5 py-3.5 text-sm font-extrabold text-[#08162f] transition hover:bg-cyan-200"><Download size={16}/> Download curriculum</button>
-              <button onClick={() => { setContact(v => ({ ...v, program: current.title })); go('contact'); }} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-5 py-3.5 text-sm font-bold text-white transition hover:bg-white/10">Enquire about program <ArrowUpRight size={16}/></button>
+            <div className="mt-6 grid grid-cols-2 gap-2">
+              <button onClick={() => openDownload(current.id)} className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-cyan-300 px-3 py-2.5 text-xs font-bold text-[#08162f] transition hover:bg-cyan-200 sm:text-sm"><Download size={15}/> Download</button>
+              <button onClick={() => { setContact(v => ({ ...v, program: current.title })); go('contact'); }} className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/20 px-3 py-2.5 text-xs font-bold text-white transition hover:bg-white/10 sm:text-sm">Enquire <ArrowUpRight size={15}/></button>
             </div>
           </div>
           <div>
@@ -331,6 +346,7 @@ export function MacroLabExperience() {
               </div>;
             })}</div>
             <div className="mt-8 rounded-2xl border border-emerald-200/15 bg-emerald-200/[.06] p-5 sm:p-6"><div className="flex items-center gap-3"><Zap className="text-emerald-200"/><b className="text-sm">What you will work towards</b></div><ul className="mt-4 grid gap-3 sm:grid-cols-2">{current.outcomes.map(x => <li key={x} className="flex gap-2 text-xs leading-6 text-slate-300"><Check size={14} className="mt-1 shrink-0 text-emerald-200"/>{x}</li>)}</ul></div>
+          </div>
           </div>
         </div>
       </section>}
@@ -392,7 +408,7 @@ export function MacroLabExperience() {
       </div>
     </footer>
 
-    <button onClick={() => setAdvisorOpen(v => !v)} className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-3 rounded-full bg-cyan-300 px-5 py-4 text-sm font-extrabold text-[#07172e] shadow-[0_12px_40px_rgba(4,25,50,.28)] transition hover:-translate-y-1 hover:bg-cyan-200"><span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#07172e]/10"><Bot size={18}/></span><span className="hidden sm:inline">Curriculum advisor</span>{advisorOpen ? <X size={17}/> : <Sparkles size={17}/>}</button>
+    <button onClick={() => setAdvisorOpen(v => !v)} aria-label={advisorOpen ? 'Close curriculum advisor' : 'Open curriculum advisor'} className="fixed bottom-4 right-4 z-40 inline-flex min-h-11 items-center gap-2 rounded-full border border-cyan-100/70 bg-cyan-300 px-3 py-2.5 text-xs font-bold text-[#07172e] shadow-lg shadow-slate-950/20 transition hover:-translate-y-0.5 hover:bg-cyan-200 sm:bottom-5 sm:right-5 sm:px-3.5"><span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#07172e]/10"><Bot size={16}/></span><span className="hidden sm:inline">Curriculum advisor</span>{advisorOpen ? <X size={15}/> : <Sparkles size={15}/>}</button>
     {advisorOpen && <div className="fixed bottom-24 right-4 z-50 flex max-h-[min(690px,calc(100dvh-130px))] w-[calc(100vw-32px)] max-w-[390px] flex-col overflow-hidden rounded-[24px] border border-slate-200 bg-white text-[#101a2e] shadow-2xl">
       <div className="flex items-center justify-between bg-[#10264a] p-4 text-white"><div className="flex items-center gap-3"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-200/15 text-cyan-200"><Bot size={22}/></span><span><b className="block text-sm">MacroLab Advisor</b><small className="text-[10px] text-slate-300">Advanced programs assistant</small></span></div><button onClick={() => setAdvisorOpen(false)} aria-label="Close advisor"><X size={19}/></button></div>
       {!advisorRegistered ? <form onSubmit={registerAdvisor} className="grid gap-3 overflow-y-auto p-5"><h3 className="text-lg font-bold">Let's get started</h3><p className="text-xs leading-5 text-slate-500">Share your details before chatting with our curriculum advisor.</p>
