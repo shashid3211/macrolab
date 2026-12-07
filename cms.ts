@@ -153,7 +153,10 @@ router.get('/admin/content', requireAdmin, async (_req, res) => {
     const [settings, faqs, programs] = await Promise.all([
       readJson(path.join(contentRoot, 'site/settings.json')),
       readJson(path.join(contentRoot, 'site/faqs.json')).catch(() => []),
-      readPublicProgramList()
+      (async () => {
+        const files = await getProgramFiles();
+        return Promise.all(files.map(name => readJson(path.join(contentRoot, 'programs', name)).catch(() => null))).then(rows => rows.filter(Boolean));
+      })()
     ]);
     res.setHeader('Cache-Control', 'no-store');
     res.json({ settings, faqs, programs });
