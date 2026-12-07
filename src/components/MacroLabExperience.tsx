@@ -20,6 +20,14 @@ type Settings = {
 };
 type ChatMessage = { role: 'user' | 'assistant'; content: string };
 
+const defaultBenefits = [
+  { title: '15-Day Money-Back Guarantee', description: 'Try the learning experience with a 15-day money-back guarantee. Refund requests are handled under MacroLab’s applicable refund terms.' },
+  { title: 'Hackathon Prizes Up to ₹75,000', description: 'Build practical solutions and compete for prizes up to ₹75,000. A minimum of 80% attendance is required to be eligible.' },
+  { title: 'Individual Mock Interviews', description: 'Get one-on-one mock interview practice after every module, with feedback to help you improve.' },
+  { title: 'Resume, Profile & Job Assistance', description: 'Get support with resume preparation, professional profile improvement and job-search readiness. This is assistance, not a job or placement guarantee.' }
+];
+
+
 const media = {
   hero: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1500&q=88',
   devops: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=85',
@@ -112,6 +120,7 @@ export function MacroLabExperience() {
   }, []);
 
   const current = useMemo(() => programs.find(p => p.id === selected) || programs[0], [programs, selected]);
+  const visibleBenefits = settings?.benefits?.length ? settings.benefits : defaultBenefits;
   const go = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     setMobileMenu(false);
@@ -217,6 +226,7 @@ export function MacroLabExperience() {
           <button onClick={() => go('programs')} className="transition hover:text-blue-700">Programs</button>
           <button onClick={() => go('journey')} className="transition hover:text-blue-700">Learning journey</button>
           <button onClick={() => go('approach')} className="transition hover:text-blue-700">Why MacroLab</button>
+          <button onClick={() => go('benefits')} className="transition hover:text-blue-700">Benefits</button>
           <button onClick={() => go('faq')} className="transition hover:text-blue-700">FAQ</button>
           <button onClick={() => go('contact')} className="transition hover:text-blue-700">Contact</button>
         </nav>
@@ -224,7 +234,7 @@ export function MacroLabExperience() {
         <button onClick={() => setMobileMenu(v => !v)} aria-label="Toggle navigation" className="rounded-xl border border-slate-200 p-2.5 text-slate-800 lg:hidden">{mobileMenu ? <X/> : <Menu/>}</button>
       </div>
       {mobileMenu && <nav className="grid gap-1 border-t border-slate-100 bg-white px-5 py-4 text-left text-sm font-semibold text-slate-700 shadow-xl lg:hidden">
-        {['Programs', 'Learning journey', 'Why MacroLab', 'FAQ', 'Contact'].map((item, i) => <button key={item} onClick={() => go(['programs','journey','approach','faq','contact'][i])} className="rounded-xl px-3 py-3 text-left hover:bg-slate-50">{item}</button>)}
+        {['Programs', 'Learning journey', 'Why MacroLab', 'Benefits', 'FAQ', 'Contact'].map((item, i) => <button key={item} onClick={() => go(['programs','journey','approach','benefits','faq','contact'][i])} className="rounded-xl px-3 py-3 text-left hover:bg-slate-50">{item}</button>)}
         <button onClick={() => { setMobileMenu(false); setAdvisorOpen(true); }} className="mt-2 rounded-xl bg-[#132c59] px-4 py-3 text-left font-bold text-white">Ask the curriculum advisor</button>
       </nav>}
     </header>
@@ -370,7 +380,7 @@ export function MacroLabExperience() {
       <section id="approach" className="scroll-mt-20 py-20 sm:py-24">
         <div className="mx-auto max-w-[1280px] px-5 sm:px-8">
           <div className="max-w-2xl"><p className="text-[11px] font-extrabold uppercase tracking-[.2em] text-blue-700">The MacroLab experience</p><h2 className="mt-4 text-3xl font-semibold tracking-[-.04em] sm:text-5xl">Support that extends beyond the syllabus.</h2></div>
-          <div className="mt-11 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{(settings?.benefits || []).map((b, i) => {
+          <div id="benefits" className="scroll-mt-24 mt-11 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{visibleBenefits.map((b, i) => {
             const icons = [ShieldCheck, Zap, MessageCircle, GraduationCap];
             const Icon = icons[i] || Check;
             return <article key={b.title} className="rounded-[23px] border border-slate-200 bg-white p-6 shadow-[0_8px_32px_rgba(15,35,70,.04)]"><span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-50 text-blue-800"><Icon size={23}/></span><h3 className="mt-5 text-base font-bold leading-snug">{b.title}</h3><p className="mt-3 text-xs leading-6 text-slate-500">{b.description}</p></article>;
