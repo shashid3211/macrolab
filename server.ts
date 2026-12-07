@@ -4,9 +4,12 @@ import path from 'path';
 import {fileURLToPath} from 'url';
 import OpenAI from 'openai';
 dotenv.config();
+// Load CMS only after dotenv so its server-side configuration is available at module initialization.
+const { default: cmsRouter } = await import('./cms');
 const __filename=fileURLToPath(import.meta.url),__dirname=path.dirname(__filename);
 const app=express(),port=process.env.PORT||3000;
 app.use(express.json({limit:'1mb'}));
+app.use('/api', cmsRouter);
 app.post('/api/contact',(req:Request,res:Response)=>{
  const {fullName,email,phone,category,message}=req.body;
  if(!fullName||!email||!phone||!category||!message)return res.status(400).json({error:'Please provide name, email, mobile number, category and message.'});
