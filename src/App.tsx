@@ -1,6 +1,6 @@
 import React from 'react';
-import { AdvancedProgramsSite } from './components/AdvancedProgramsSite';
+import { MacroLabExperience } from './components/MacroLabExperience';
 
 export default function App() {
-  return <AdvancedProgramsSite />;
+  return <MacroLabExperience />;
 }
